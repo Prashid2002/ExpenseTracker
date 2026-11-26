@@ -1,0 +1,7 @@
+# Activate venv
+source .env/bin/Activate
+
+# Run Streamlit app.py
+streamlit run app.py
+
+
